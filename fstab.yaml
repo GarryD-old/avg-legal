@@ -1,5 +1,5 @@
 mountpoints:
   /:
-    url: "https://author-p149556-e1770427.adobeaemcloud.com/bin/franklin.delivery/GarryD-old/avg-legal/main"
+    url: "https://author-p149556-e1749225.adobeaemcloud.com/bin/franklin.delivery/GarryD-old/avg-legal/main"
     type: "markup"
     suffix: ".html"
